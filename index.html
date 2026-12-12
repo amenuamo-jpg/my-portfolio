@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio of Alex Morgan, a creative front-end developer building thoughtful digital experiences.">
+    <title>Alex Morgan — Creative Developer</title>
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Alex Morgan, back to top">
+        <span class="brand-mark">AM</span>
+        <span>Alex Morgan</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Work</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero section">
+        <div class="hero-copy">
+          <p class="eyebrow reveal">Independent creative developer</p>
+          <h1 class="reveal">I build digital<br><em>experiences</em> that<br>feel alive.</h1>
+          <p class="hero-intro reveal">I’m Alex, a developer focused on expressive interfaces, purposeful motion and clean code.</p>
+          <div class="hero-actions reveal">
+            <a class="button button-primary" href="#projects">Explore my work <span>↘</span></a>
+            <a class="text-link" href="#contact">Let’s talk <span>→</span></a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="orb orb-one"></div>
+          <div class="orb orb-two"></div>
+          <div class="portrait-card">
+            <div class="portrait-grid"></div>
+            <div class="portrait-silhouette">
+              <span class="head"></span>
+              <span class="body"></span>
+            </div>
+            <p>Available for<br>selected projects</p>
+          </div>
+          <span class="status-dot"></span>
+        </div>
+
+        <a class="scroll-cue" href="#about" aria-label="Scroll to about section">
+          <span>Scroll to discover</span>
+          <i>↓</i>
+        </a>
+      </section>
+
+      <section id="about" class="about section">
+        <div class="section-label reveal">
+          <span>01</span>
+          <p>About me</p>
+        </div>
+        <div class="about-content">
+          <h2 class="reveal">Good design should be felt <em>before</em> it is understood.</h2>
+          <div class="about-details reveal">
+            <p>I blend design thinking with modern front-end development to turn ambitious ideas into memorable products. My approach is curious, collaborative and detail-driven.</p>
+            <p>When I’m not coding, you’ll find me collecting typography, photographing architecture or chasing my next coffee.</p>
+          </div>
+        </div>
+        <div class="services reveal">
+          <article>
+            <span>01</span>
+            <h3>Creative development</h3>
+            <p>Interactive websites built with performance and personality.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>UI / UX design</h3>
+            <p>Clear interfaces shaped around real people and real goals.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Motion & interaction</h3>
+            <p>Thoughtful movement that supports the story, never distracts.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" class="projects section">
+        <div class="section-heading reveal">
+          <div class="section-label">
+            <span>02</span>
+            <p>Selected work</p>
+          </div>
+          <h2>Recent<br><em>projects</em></h2>
+          <p>A selection of digital products and experiences made with care.</p>
+        </div>
+        <div id="projects-grid" class="projects-grid" aria-live="polite"></div>
+      </section>
+
+      <section id="contact" class="contact section">
+        <div class="section-label reveal">
+          <span>03</span>
+          <p>Get in touch</p>
+        </div>
+        <div class="contact-main reveal">
+          <p>Have a project in mind?</p>
+          <h2>Let’s make<br>something <em>great.</em></h2>
+          <a class="contact-link" href="mailto:hello@alexmorgan.dev">
+            hello@alexmorgan.dev <span>↗</span>
+          </a>
+        </div>
+        <footer>
+          <p>© <span id="year"></span> Alex Morgan</p>
+          <div>
+            <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a>
+            <a href="https://linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+          </div>
+          <a href="#home">Back to top ↑</a>
+        </footer>
+      </section>
+    </main>
+
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
